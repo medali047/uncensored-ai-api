@@ -75,3 +75,7 @@ Save [configs/opencode.json](configs/opencode.json) as `~/.config/opencode/openc
 ---
 
 <sub>Documentation and examples only (MIT). Prices updated automatically — last update 2026-11-29. You are responsible for using any model lawfully and according to the terms of service. ⭐ Star to get notified when new models land.</sub>
+
+---
+
+🏆 **Benchmark:** 14 uncensored / abliterated models on 37 tasks → [apixoai.online/benchmarks](https://apixoai.online/benchmarks?src=gh-one) · [summary in the main README](../README.md#-benchmark-uncensored--abliterated-models-tested)

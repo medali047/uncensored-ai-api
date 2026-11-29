@@ -73,3 +73,7 @@ curl https://api.apixoai.online/v1/chat/completions \
 ---
 
 <sub>Data: CC BY 4.0 — use it, cite it. ⭐ Star to get the next run (new models are added as they launch).</sub>
+
+---
+
+🏆 **Benchmark:** 14 uncensored / abliterated models on 37 tasks → [apixoai.online/benchmarks](https://apixoai.online/benchmarks?src=gh-one) · [summary in the main README](../README.md#-benchmark-uncensored--abliterated-models-tested)

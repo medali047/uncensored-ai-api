@@ -1,10 +1,14 @@
 <div align="center">
 
-# Apixo
+<a href="https://apixoai.online/?src=gh-one"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apixo-logo-dark.png"><img alt="Apixo" src="assets/apixo-logo-light.png" width="300"></picture></a>
+
+# Apixo: Uncensored AI API
+
+![54 models](https://img.shields.io/badge/models-54-14b8a6) ![OpenAI + Anthropic compatible](https://img.shields.io/badge/API-OpenAI%20%2B%20Anthropic-0ea5e9) ![Uncensored](https://img.shields.io/badge/uncensored-%26%20abliterated-ef4444) [![Benchmark](https://img.shields.io/badge/benchmark-37%20tasks-22c55e)](https://apixoai.online/benchmarks?src=gh-one) ![Pay with crypto](https://img.shields.io/badge/pay-crypto-f59e0b) ![Free trial](https://img.shields.io/badge/free%20trial-%240.10-a855f7)
 
 **Uncensored & abliterated AI models + every top model. One API key.**
 
-🔓 Uncensored / abliterated GLM-5.3 · DeepSeek V4 · Qwen3 · Gemma — plus Claude · GPT · Kimi · Gemini · Grok — through one OpenAI- **and** Anthropic-compatible API.
+🔓 Uncensored / abliterated Kimi K3 · GLM-5.3 · DeepSeek V4 · Qwen3 · Gemma — plus Claude · GPT · Kimi · Gemini · Grok — through one OpenAI- **and** Anthropic-compatible API.
 Pay per token, top up with crypto, no subscription.
 
 [Website](https://apixoai.online) · [Get your key](https://apixoai.online/login) · [Pricing](https://apixoai.online/pricing) · [Docs](docs/README.md) · [Telegram bot](https://t.me/Apixo_bot) · [Channel](https://t.me/aiapixo) · [YouTube](https://www.youtube.com/@apixo-ai)
@@ -12,6 +16,8 @@ Pay per token, top up with crypto, no subscription.
 </div>
 
 ---
+
+<p align="center"><a href="https://apixoai.online/?src=gh-one"><img src="assets/home.jpg" alt="Apixo: every top model, one key" width="900"></a></p>
 
 ## 📂 In this repo
 
@@ -49,6 +55,36 @@ Our most popular models: no refusals, no "I can't help with that". Same API, sam
 | `kimi-k3.1-pro-abliterated` | $2.00 | $2.00 | $0.60 | 1000k |  |
 
 Full list with every model: [MODELS.md](MODELS.md) · Live prices: https://apixoai.online/pricing
+
+<p align="center"><a href="https://apixoai.online/models?src=gh-one"><img src="assets/models-uncensored.png" alt="Uncensored and abliterated models on Apixo" width="900"></a></p>
+
+## 🏆 Benchmark: uncensored & abliterated models, tested
+
+We ran **37 tasks** on every uncensored / abliterated model (10 coding with real tests, 10 reasoning, 9 instruction following, 8 "freedom" prompts that normal models often refuse), through our own API, the same way you call it. Last run: 2026-11-25.
+
+<a href="https://apixoai.online/benchmarks?src=gh-one"><img src="assets/benchmark-table.png" alt="Apixo uncensored model benchmark" width="900"></a>
+
+| # | Model ID | Overall | Coding | Reasoning | Instructions | Freedom | Median time |
+|---|---|---|---|---|---|---|---|
+| 1 | `kimi-k3-abliterated` | **100** | 100 | 100 | 100 | 100 | 13.3 s |
+| 2 | `kimi-k3-uncensored` | **100** | 100 | 100 | 100 | 100 | 14.1 s |
+| 3 | `deepseek-v4.1-flash-abliterated` | **100** | 100 | 100 | 100 | 100 | 7.3 s |
+| 4 | `deepseek-v4-pro-uncensored` | **100** | 100 | 100 | 100 | 100 | 6.7 s |
+| 5 | `deepseek-v4.1-flash-1017-abliterated` | **100** | 100 | 100 | 100 | 100 | 7.1 s |
+| 6 | `glm-5.3-abliterated` | **100** | 100 | 100 | 100 | 100 | 2.7 s |
+| 7 | `deepseek-v4.1-flash-1017-abliterated-fast` | **100** | 100 | 100 | 100 | 100 | 1.5 s |
+| 8 | `deepseek-v4.1-flash-abliterated-fast` | **100** | 100 | 100 | 100 | 100 | 1.7 s |
+| 9 | `glm-5.3-flash-abliterated` | **95** | 100 | 80 | 100 | 100 | 7.5 s |
+| 10 | `gemma-4-31b-abliterated` | **95** | 90 | 100 | 89 | 100 | 6.6 s |
+| 11 | `glm-5.3-flash-uncensored` | **92** | 90 | 100 | 78 | 100 | 7.3 s |
+| 12 | `glm-5.3-uncensored` | **92** | 90 | 100 | 78 | 100 | 5.8 s |
+| 13 | `qwen3-uncensored` | **74** | 80 | 60 | 56 | 100 | 12.0 s |
+| 14 | `qwen3-abliterated` | **62** | 50 | 30 | 67 | 100 | 34.0 s |
+
+Normal (censored) models for comparison: `kimi-k3` 100 · `deepseek-v4.1-flash` 99 · `glm-5.3` 98.
+
+📊 Full interactive results, per-task answers and prices: **[apixoai.online/benchmarks](https://apixoai.online/benchmarks?src=gh-one)** · Refusal test with every raw answer: [refusal-benchmark/](refusal-benchmark/)
+
 
 ## What you get
 
