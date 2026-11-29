@@ -1,0 +1,61 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "apixo/glm-5.3-abliterated",
+  "provider": {
+    "apixo": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Apixo",
+      "options": {
+        "baseURL": "https://api.apixoai.online/v1",
+        "apiKey": "sk-apixo-YOUR_KEY"
+      },
+      "models": {
+        "glm-5.3-abliterated": {
+          "name": "glm-5.3-abliterated"
+        },
+        "deepseek-v4.1-flash-1017-abliterated": {
+          "name": "deepseek-v4.1-flash-1017-abliterated"
+        },
+        "deepseek-v4.1-flash-abliterated": {
+          "name": "deepseek-v4.1-flash-abliterated"
+        },
+        "deepseek-v4-pro-uncensored": {
+          "name": "deepseek-v4-pro-uncensored"
+        },
+        "glm-5.3-uncensored": {
+          "name": "glm-5.3-uncensored"
+        },
+        "glm-5.3-flash-uncensored": {
+          "name": "glm-5.3-flash-uncensored"
+        },
+        "deepseek-v4.1-flash-abliterated-fast": {
+          "name": "deepseek-v4.1-flash-abliterated-fast"
+        },
+        "deepseek-v4.1-flash-1017-abliterated-fast": {
+          "name": "deepseek-v4.1-flash-1017-abliterated-fast"
+        },
+        "glm-5.3-flash-abliterated": {
+          "name": "glm-5.3-flash-abliterated"
+        },
+        "kimi-k3-uncensored": {
+          "name": "kimi-k3-uncensored"
+        },
+        "qwen3-abliterated": {
+          "name": "qwen3-abliterated"
+        },
+        "qwen3-uncensored": {
+          "name": "qwen3-uncensored"
+        },
+        "gemma-4-31b-abliterated": {
+          "name": "gemma-4-31b-abliterated"
+        },
+        "kimi-k3-abliterated": {
+          "name": "kimi-k3-abliterated"
+        },
+        "kimi-k3.1-pro-abliterated": {
+          "name": "kimi-k3.1-pro-abliterated"
+        }
+      }
+    }
+  }
+}

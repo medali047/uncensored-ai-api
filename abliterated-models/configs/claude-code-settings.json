@@ -1,0 +1,11 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://api.apixoai.online",
+    "ANTHROPIC_AUTH_TOKEN": "sk-apixo-YOUR_KEY",
+    "ANTHROPIC_MODEL": "glm-5.3-abliterated",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "glm-5.3-abliterated",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "glm-5.3-abliterated",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "glm-5.3-abliterated",
+    "CLAUDE_CODE_SUBAGENT_MODEL": "glm-5.3-abliterated"
+  }
+}
