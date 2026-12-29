@@ -21,7 +21,7 @@ x-api-key: sk-apixo-YOUR_KEY
 | `POST` | `/v1/messages/count_tokens` | Anthropic token counting (not billed) |
 | `GET` | `/v1/models` | List of models available to you |
 
-Every model works on every format — you can call `claude-fable-5` through `/v1/chat/completions` or `gpt-6-astra` through `/v1/messages`. Request bodies are forwarded unchanged, so tools, images, reasoning / thinking parameters and JSON mode work as documented by OpenAI and Anthropic.
+Every model works on every format — you can call `claude-sonnet-5` through `/v1/chat/completions` or `gpt-6-astra` through `/v1/messages`. Request bodies are forwarded unchanged, so tools, images, reasoning / thinking parameters and JSON mode work as documented by OpenAI and Anthropic.
 
 ## Streaming
 

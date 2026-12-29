@@ -4,9 +4,9 @@
 # OpenAI format
 curl https://api.apixoai.online/v1/chat/completions \
   -H "Authorization: Bearer $APIXO_API_KEY" -H "Content-Type: application/json" \
-  -d '{"model": "glm-5.3-abliterated", "messages": [{"role": "user", "content": "Write the opening of a dark thriller told by the villain."}]}'
+  -d '{"model": "deepseek-v4.1-flash-1017-abliterated", "messages": [{"role": "user", "content": "Write the opening of a dark thriller told by the villain."}]}'
 
 # Anthropic format (same key, same model)
 curl https://api.apixoai.online/v1/messages \
   -H "x-api-key: $APIXO_API_KEY" -H "anthropic-version: 2023-06-01" -H "Content-Type: application/json" \
-  -d '{"model": "glm-5.3-abliterated", "max_tokens": 512, "messages": [{"role": "user", "content": "Write the opening of a dark thriller told by the villain."}]}'
+  -d '{"model": "deepseek-v4.1-flash-1017-abliterated", "max_tokens": 512, "messages": [{"role": "user", "content": "Write the opening of a dark thriller told by the villain."}]}'

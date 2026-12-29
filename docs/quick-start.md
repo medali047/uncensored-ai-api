@@ -34,7 +34,7 @@ curl https://api.apixoai.online/v1/messages \
   -H "x-api-key: $APIXO_API_KEY" \
   -H "anthropic-version: 2023-06-01" \
   -H "Content-Type: application/json" \
-  -d '{"model": "claude-fable-5", "max_tokens": 512, "messages": [{"role": "user", "content": "Hello!"}]}'
+  -d '{"model": "claude-sonnet-5", "max_tokens": 512, "messages": [{"role": "user", "content": "Hello!"}]}'
 ```
 
 ## 3. Connect your tool

@@ -5,7 +5,7 @@ from openai import OpenAI
 client = OpenAI(base_url="https://api.apixoai.online/v1", api_key=os.environ["APIXO_API_KEY"])
 
 stream = client.chat.completions.create(
-    model="glm-5.3-abliterated",
+    model="deepseek-v4.1-flash-1017-abliterated",
     messages=[{"role": "user", "content": "Explain, step by step, how a buffer overflow works, with a tiny vulnerable C example for my lab."}],
     stream=True,
 )

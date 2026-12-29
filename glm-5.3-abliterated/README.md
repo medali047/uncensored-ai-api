@@ -28,11 +28,14 @@ GLM-5.3 is one of the strongest open-weight coding models. The abliterated versi
 | Model ID | Type | Input / 1M | Output / 1M | Cached input / 1M | Context | Free trial |
 |---|---|---|---|---|---|---|
 | `glm-5.3-abliterated` | abliterated | $1.40 | $1.40 | $0.40 | 1M | ✅ |
+| `glm-5.3-flash-uncensored` | uncensored | $0.15 | $0.15 | $0.012 | 1M | ✅ |
 | `glm-5.3-uncensored` | uncensored | $0.35 | $0.35 | $0.10 | 1M | ✅ |
-| `glm-5.3-flash-uncensored` | uncensored | $0.10 | $0.10 | $0.009 | 1M | ✅ |
 | `glm-5.3` | standard | $0.20 | $0.20 | $0.06 | 1M |  |
+| `glm-5.4-uncensored` | uncensored | $0.80 | $2.50 | $0.15 | 1M |  |
 | `glm-5.3-flash-abliterated` | abliterated | $0.34 | $0.34 | $0.034 | 1M |  |
 | `glm-5.3-flash` | standard | $0.10 | $0.10 | $0.009 | 1M | ✅ |
+| `glm-5.4-abliterated` | abliterated | $2.00 | $4.00 | $0.31 | 1.048576M |  |
+| `glm-5.4` | standard | $0.60 | $1.90 | $0.11 | 1M |  |
 | `glm-5.2` | standard | $0.20 | $0.20 | $0.06 | 1M |  |
 
 ## Quick start (2 minutes)
@@ -74,8 +77,8 @@ Save [configs/opencode.json](configs/opencode.json) as `~/.config/opencode/openc
 
 ---
 
-<sub>Documentation and examples only (MIT). Prices updated automatically — last update 2026-11-29. You are responsible for using any model lawfully and according to the terms of service. ⭐ Star to get notified when new models land.</sub>
+<sub>Documentation and examples only (MIT). Prices updated automatically — last update 2026-12-29. You are responsible for using any model lawfully and according to the terms of service. ⭐ Star to get notified when new models land.</sub>
 
 ---
 
-🏆 **Benchmark:** 14 uncensored / abliterated models on 37 tasks → [apixoai.online/benchmarks](https://apixoai.online/benchmarks?src=gh-one) · [summary in the main README](../README.md#-benchmark-uncensored--abliterated-models-tested)
+🏆 **Benchmark:** 23 uncensored / abliterated models on 37 tasks → [apixoai.online/benchmarks](https://apixoai.online/benchmarks?src=gh-one) · [summary in the main README](../README.md#-benchmark-uncensored--abliterated-models-tested)

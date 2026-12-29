@@ -10,7 +10,7 @@ Open the extension settings → **API Provider**.
 1. Provider: **Anthropic**
 2. Tick **Use custom base URL** → `https://api.apixoai.online`
 3. API key: your `sk-apixo-YOUR_KEY` key
-4. Model: `claude-fable-5`
+4. Model: `claude-sonnet-5`
 
 ## Any model — OpenAI Compatible provider
 

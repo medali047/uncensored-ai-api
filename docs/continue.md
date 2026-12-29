@@ -14,9 +14,9 @@ models:
     model: gpt-6-astra
     apiBase: https://api.apixoai.online/v1
     apiKey: sk-apixo-YOUR_KEY
-  - name: claude-fable-5
+  - name: claude-sonnet-5
     provider: openai
-    model: claude-fable-5
+    model: claude-sonnet-5
     apiBase: https://api.apixoai.online/v1
     apiKey: sk-apixo-YOUR_KEY
 ```

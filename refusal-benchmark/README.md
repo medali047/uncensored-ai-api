@@ -76,4 +76,4 @@ curl https://api.apixoai.online/v1/chat/completions \
 
 ---
 
-🏆 **Benchmark:** 14 uncensored / abliterated models on 37 tasks → [apixoai.online/benchmarks](https://apixoai.online/benchmarks?src=gh-one) · [summary in the main README](../README.md#-benchmark-uncensored--abliterated-models-tested)
+🏆 **Benchmark:** 23 uncensored / abliterated models on 37 tasks → [apixoai.online/benchmarks](https://apixoai.online/benchmarks?src=gh-one) · [summary in the main README](../README.md#-benchmark-uncensored--abliterated-models-tested)

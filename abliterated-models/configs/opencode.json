@@ -1,6 +1,6 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "model": "apixo/glm-5.3-abliterated",
+  "model": "apixo/deepseek-v4.1-flash-1017-abliterated",
   "provider": {
     "apixo": {
       "npm": "@ai-sdk/openai-compatible",
@@ -10,14 +10,20 @@
         "apiKey": "sk-apixo-YOUR_KEY"
       },
       "models": {
-        "glm-5.3-abliterated": {
-          "name": "glm-5.3-abliterated"
-        },
         "deepseek-v4.1-flash-1017-abliterated": {
           "name": "deepseek-v4.1-flash-1017-abliterated"
         },
+        "glm-5.3-abliterated": {
+          "name": "glm-5.3-abliterated"
+        },
+        "kimi-k3.1-pro-abliterated": {
+          "name": "kimi-k3.1-pro-abliterated"
+        },
         "deepseek-v4.1-flash-abliterated": {
           "name": "deepseek-v4.1-flash-abliterated"
+        },
+        "deepseek-v4.1-flash-1214-abliterated": {
+          "name": "deepseek-v4.1-flash-1214-abliterated"
         },
         "deepseek-v4.1-flash-abliterated-fast": {
           "name": "deepseek-v4.1-flash-abliterated-fast"
@@ -25,20 +31,23 @@
         "deepseek-v4.1-flash-1017-abliterated-fast": {
           "name": "deepseek-v4.1-flash-1017-abliterated-fast"
         },
+        "deepseek-v4-pro-abliterated": {
+          "name": "deepseek-v4-pro-abliterated"
+        },
         "glm-5.3-flash-abliterated": {
           "name": "glm-5.3-flash-abliterated"
+        },
+        "glm-5.4-abliterated": {
+          "name": "glm-5.4-abliterated"
+        },
+        "kimi-k3-abliterated": {
+          "name": "kimi-k3-abliterated"
         },
         "qwen3-abliterated": {
           "name": "qwen3-abliterated"
         },
         "gemma-4-31b-abliterated": {
           "name": "gemma-4-31b-abliterated"
-        },
-        "kimi-k3-abliterated": {
-          "name": "kimi-k3-abliterated"
-        },
-        "kimi-k3.1-pro-abliterated": {
-          "name": "kimi-k3.1-pro-abliterated"
         }
       }
     }

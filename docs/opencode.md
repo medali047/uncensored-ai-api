@@ -2,7 +2,9 @@
 
 _Configure OpenCode to use Apixo models._
 
-> **Two OpenCode versions, two files.** The **desktop app (version 2)** from opencode.ai needs the *OpenCode Desktop* file. **OpenCode in a terminal (version 1.x)** needs the *OpenCode (terminal)* file. Each version ignores the other one's format. Get both with your key filled in from [Dashboard → Setup](https://apixoai.online/dashboard/setup), or ask the bot with `/setup`.
+> **One file for every OpenCode version.** The *OpenCode Desktop* file from [Dashboard → Setup](https://apixoai.online/dashboard/setup) (or `/setup` in the bot) works in the desktop app **and** in the terminal, old and new versions, with your key already inside.
+>
+> **Easier:** try [Apixo Code](https://apixoai.online/docs/apixo-code), our own version of OpenCode with browser login, nothing to configure.
 
 ## Terminal (version 1.x)
 
@@ -26,7 +28,7 @@ OpenCode reads `~/.config/opencode/opencode.json` (or `opencode.json` in your pr
       "npm": "@ai-sdk/anthropic",
       "name": "Apixo — Claude",
       "options": { "baseURL": "https://api.apixoai.online/v1", "apiKey": "sk-apixo-YOUR_KEY" },
-      "models": { "claude-fable-5": { "name": "claude-fable-5" } }
+      "models": { "claude-sonnet-5": { "name": "claude-sonnet-5" } }
     }
   }
 }

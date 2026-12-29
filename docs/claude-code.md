@@ -53,11 +53,11 @@ In that folder, create a file named exactly **`settings.json`** with this conten
   "env": {
     "ANTHROPIC_BASE_URL": "https://api.apixoai.online",
     "ANTHROPIC_AUTH_TOKEN": "sk-apixo-YOUR_KEY",
-    "ANTHROPIC_MODEL": "claude-fable-5",
-    "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-fable-5",
-    "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-fable-5",
-    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "claude-fable-5",
-    "CLAUDE_CODE_SUBAGENT_MODEL": "claude-fable-5"
+    "ANTHROPIC_MODEL": "claude-sonnet-5",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-sonnet-5",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-sonnet-5",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "claude-sonnet-5",
+    "CLAUDE_CODE_SUBAGENT_MODEL": "claude-sonnet-5"
   }
 }
 ```
@@ -112,11 +112,11 @@ Instead of the file you can set environment variables for the current terminal.
 ```bash
 export ANTHROPIC_BASE_URL=https://api.apixoai.online
 export ANTHROPIC_AUTH_TOKEN=sk-apixo-YOUR_KEY
-export ANTHROPIC_MODEL=claude-fable-5
-export ANTHROPIC_DEFAULT_OPUS_MODEL=claude-fable-5
-export ANTHROPIC_DEFAULT_SONNET_MODEL=claude-fable-5
-export ANTHROPIC_DEFAULT_HAIKU_MODEL=claude-fable-5
-export CLAUDE_CODE_SUBAGENT_MODEL=claude-fable-5
+export ANTHROPIC_MODEL=claude-sonnet-5
+export ANTHROPIC_DEFAULT_OPUS_MODEL=claude-sonnet-5
+export ANTHROPIC_DEFAULT_SONNET_MODEL=claude-sonnet-5
+export ANTHROPIC_DEFAULT_HAIKU_MODEL=claude-sonnet-5
+export CLAUDE_CODE_SUBAGENT_MODEL=claude-sonnet-5
 claude
 ```
 
@@ -125,11 +125,11 @@ claude
 ```powershell
 $env:ANTHROPIC_BASE_URL="https://api.apixoai.online"
 $env:ANTHROPIC_AUTH_TOKEN="sk-apixo-YOUR_KEY"
-$env:ANTHROPIC_MODEL="claude-fable-5"
-$env:ANTHROPIC_DEFAULT_OPUS_MODEL="claude-fable-5"
-$env:ANTHROPIC_DEFAULT_SONNET_MODEL="claude-fable-5"
-$env:ANTHROPIC_DEFAULT_HAIKU_MODEL="claude-fable-5"
-$env:CLAUDE_CODE_SUBAGENT_MODEL="claude-fable-5"
+$env:ANTHROPIC_MODEL="claude-sonnet-5"
+$env:ANTHROPIC_DEFAULT_OPUS_MODEL="claude-sonnet-5"
+$env:ANTHROPIC_DEFAULT_SONNET_MODEL="claude-sonnet-5"
+$env:ANTHROPIC_DEFAULT_HAIKU_MODEL="claude-sonnet-5"
+$env:CLAUDE_CODE_SUBAGENT_MODEL="claude-sonnet-5"
 claude
 ```
 

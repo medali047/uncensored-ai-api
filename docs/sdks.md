@@ -24,7 +24,7 @@ import anthropic
 
 client = anthropic.Anthropic(base_url="https://api.apixoai.online", api_key="sk-apixo-YOUR_KEY")
 msg = client.messages.create(
-    model="claude-fable-5",
+    model="claude-sonnet-5",
     max_tokens=1024,
     messages=[{"role": "user", "content": "Explain SSE in one paragraph"}],
 )

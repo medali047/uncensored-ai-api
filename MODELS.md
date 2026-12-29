@@ -1,6 +1,6 @@
 # Models & prices
 
-_Updated automatically: 2026-11-29. Always-current list: https://apixoai.online/pricing · or `GET https://api.apixoai.online/v1/models`._
+_Updated automatically: 2026-12-29. Always-current list: https://apixoai.online/pricing · or `GET https://api.apixoai.online/v1/models`._
 
 Prices in **USD per 1M tokens**. Cached input is billed at the cache price. ✅ = available on the free trial.
 
@@ -10,29 +10,39 @@ Open-weight models with the refusal layer removed (**abliterated**) or fine-tune
 
 | Model ID | Input | Output | Cached input | Context | Trial |
 |---|---|---|---|---|---|
-| `glm-5.3-abliterated` | $1.40 | $1.40 | $0.40 | 1000k | ✅ |
 | `deepseek-v4.1-flash-1017-abliterated` | $0.30 | $0.30 | $0.12 | 1000k | ✅ |
+| `glm-5.3-abliterated` | $1.40 | $1.40 | $0.40 | 1000k | ✅ |
+| `kimi-k3.1-pro-abliterated` | $2.00 | $3.50 | $0.60 | 1000k |  |
 | `deepseek-v4.1-flash-abliterated` | $0.30 | $0.30 | $0.10 | 1000k | ✅ |
-| `deepseek-v4-pro-uncensored` | $0.50 | $0.50 | $0.10 | 1000k | ✅ |
-| `glm-5.3-uncensored` | $0.35 | $0.35 | $0.10 | 1000k | ✅ |
-| `glm-5.3-flash-uncensored` | $0.10 | $0.10 | $0.009 | 1000k | ✅ |
+| `deepseek-v4.1-flash-1214-abliterated` | $0.40 | $1.80 | $0.08 | 1049k |  |
 | `deepseek-v4.1-flash-abliterated-fast` | $1.40 | $1.40 | $0.32 | 1000k | ✅ |
-| `deepseek-v4.1-flash-1017-abliterated-fast` | $1.40 | $1.40 | $0.32 | 1000k |  |
-| `glm-5.3-flash-abliterated` | $0.34 | $0.34 | $0.034 | 1000k |  |
+| `glm-5.3-flash-uncensored` | $0.15 | $0.15 | $0.012 | 1000k | ✅ |
+| `kimi-k3.1-pro-uncensored` | $1.00 | $5.00 | $0.10 | — |  |
+| `glm-5.3-uncensored` | $0.35 | $0.35 | $0.10 | 1000k | ✅ |
+| `deepseek-v4-pro-uncensored` | $0.50 | $0.50 | $0.008 | 1000k | ✅ |
+| `deepseek-v4.1-flash-1017-abliterated-fast` | $1.40 | $1.40 | $0.32 | 1000k | ✅ |
+| `glm-5.4-uncensored` | $0.80 | $2.50 | $0.15 | 1000k |  |
+| `deepseek-v4-pro-abliterated` | $0.80 | $3.20 | $0.08 | 1000k |  |
 | `kimi-k3-uncensored` | $0.45 | $0.45 | $0.09 | 1000k |  |
-| `qwen3-abliterated` | $0.49 | $2.37 | $0.49 | 33k |  |
-| `qwen3-uncensored` | $0.49 | $2.37 | $0.49 | 33k |  |
-| `gemma-4-31b-abliterated` | $0.24 | $0.72 | $0.24 | 33k |  |
+| `deepseek-v4.1-flash-1017-uncensored` | $0.30 | $1.20 | $0.006 | 1049k |  |
+| `glm-5.3-flash-abliterated` | $0.34 | $0.34 | $0.034 | 1000k |  |
+| `glm-5.4-abliterated` | $2.00 | $4.00 | $0.31 | 1049k |  |
+| `deepseek-v4.1-flash-1214-uncensored` | $0.30 | $1.20 | $0.006 | 1000k |  |
 | `kimi-k3-abliterated` | $0.45 | $0.45 | $0.09 | 1000k |  |
+| `deepseek-v4.1-flash-uncensored` | $0.30 | $1.20 | $0.006 | 1000k |  |
+| `qwen3-uncensored` | $0.49 | $2.37 | $0.49 | 33k |  |
 | `glm5.3-flash-abliterated-backup` | $0.34 | $0.34 | $0.034 | 1000k |  |
-| `kimi-k3.1-pro-abliterated` | $2.00 | $2.00 | $0.60 | 1000k |  |
+| `qwen3-abliterated` | $0.49 | $2.37 | $0.49 | 33k |  |
+| `gemma-4-31b-abliterated` | $0.24 | $0.72 | $0.24 | 33k |  |
 
 ## Google
 
 | Model ID | Input | Output | Cached input | Official (in / out) | Context | Trial |
 |---|---|---|---|---|---|---|
-| `gemini-4-neon` | $1.00 | $1.00 | $0.10 | — | 128k |  |
-| `gemini-4-argon` | $0.60 | $0.60 | $0.10 | — | 128k | ✅ |
+| `gemini-4-neon` | $1.00 | $1.00 | $0.10 | — | 1000k |  |
+| `gemini-4-argon` | $0.60 | $0.60 | $0.10 | — | 1049k | ✅ |
+| `gemini-4-carbon` | $1.00 | $3.00 | $0.10 | — | 1049k |  |
+| `gemini-4-hydrogen` | $0.75 | $3.75 | $0.04 | — | 1049k |  |
 
 ## OpenAI
 
@@ -40,29 +50,29 @@ Open-weight models with the refusal layer removed (**abliterated**) or fine-tune
 |---|---|---|---|---|---|---|
 | `gpt-6-astra` | $0.90 | $0.90 | $0.08 | $10.00 / $50.00 −91% | 1050k | ✅ |
 | `gpt-6.2-astra` | $1.30 | $1.30 | $0.12 | — | 1050k |  |
-| `gpt-6.1-sol` | $0.20 | $0.20 | $0.04 | $2.00 / $10.00 −90% | 1050k | ✅ |
+| `gpt-6.3-astra` | $1.30 | $1.30 | $0.12 | $8.00 / $40.00 −84% | 1050k |  |
+| `gpt-6.1-sol` | $0.20 | $0.90 | $0.04 | $2.00 / $10.00 −90% | 1050k | ✅ |
 | `gpt-6-sol` | $0.30 | $0.30 | $0.08 | $2.00 / $10.00 −85% | 1050k |  |
 | `gpt-6-luna` | $0.10 | $0.10 | $0.02 | — | 1050k | ✅ |
 | `gpt-5.6-sol` | $0.90 | $0.90 | $0.08 | $4.00 / $20.00 −78% | 1000k |  |
 | `gpt-5.6-terra` | $0.90 | $0.90 | $0.08 | $2.00 / $12.00 −55% | 1000k |  |
 | `gpt-5.6-luna` | $0.90 | $0.90 | $0.08 | — | 1000k |  |
 | `gpt-5.5` | $0.90 | $0.90 | $0.08 | $5.00 / $30.00 −82% | 1000k |  |
+| `gpt-6.2-sol` | $0.30 | $0.90 | $0.08 | — | 1050k |  |
+| `gpt-6.1-terra` | $0.15 | $0.70 | $0.01 | — | 1050k |  |
 
 ## Anthropic
 
 | Model ID | Input | Output | Cached input | Official (in / out) | Context | Trial |
 |---|---|---|---|---|---|---|
-| `claude-fable-5` | $0.90 | $0.90 | $0.08 | $10.00 / $50.00 −91% | 1000k | ✅ |
 | `claude-sonnet-5` | $0.90 | $0.90 | $0.08 | $2.00 / $10.00 −55% | 1000k | ✅ |
-| `claude-opus-4-6` | $0.90 | $0.90 | $0.08 | $5.00 / $25.00 −82% | 1000k |  |
-| `claude-opus-4-7` | $0.90 | $0.90 | $0.08 | $5.00 / $25.00 −82% | 1000k |  |
-| `claude-opus-4-8` | $0.90 | $0.90 | $0.08 | $5.00 / $25.00 −82% | 1000k |  |
-| `claude-opus-5` | $0.90 | $0.90 | $0.08 | $5.00 / $25.00 −82% | 1000k |  |
-| `claude-opus-5-5` | $1.60 | $1.60 | $0.16 | $4.00 / $20.00 −60% | 1000k |  |
-| `claude-sonnet-5-5` | $1.50 | $1.50 | $0.18 | — | 1000k | ✅ |
+| `claude-opus-5-6` | $2.40 | $12.00 | $0.12 | $4.00 / $20.00 −40% | 1000k |  |
+| `claude-opus-5-5` | $1.60 | $4.30 | $0.16 | $4.00 / $20.00 −60% | 1000k |  |
+| `claude-sonnet-5-6` | $1.00 | $5.00 | $0.05 | $2.00 / $10.00 −50% | 1000k |  |
+| `claude-sonnet-5-5` | $1.50 | $2.15 | $0.18 | — | 1000k | ✅ |
 | `claude-haiku-5-5` | $0.09 | $0.09 | $0.03 | — | 1000k | ✅ |
 | `claude-opus-5-5-max` | $1.60 | $1.60 | $0.14 | — | 1000k |  |
-| `claude-fable-5-2` | $2.40 | $2.40 | $0.15 | — | 1000k |  |
+| `claude-fable-5-2` | $2.40 | $9.00 | $0.15 | — | 1000k |  |
 
 ## Zhipu AI
 
@@ -71,6 +81,7 @@ Open-weight models with the refusal layer removed (**abliterated**) or fine-tune
 | `glm-5.2` | $0.20 | $0.20 | $0.06 | $1.40 / $4.40 −86% | 1000k |  |
 | `glm-5.3` | $0.20 | $0.20 | $0.06 | $1.40 / $4.40 −86% | 1000k |  |
 | `glm-5.3-flash` | $0.10 | $0.10 | $0.009 | $0.15 / $0.50 −33% | 1000k | ✅ |
+| `glm-5.4` | $0.60 | $1.90 | $0.11 | — | 1000k |  |
 
 ## DeepSeek
 
@@ -79,6 +90,7 @@ Open-weight models with the refusal layer removed (**abliterated**) or fine-tune
 | `deepseek-v4.1-flash` | $0.04 | $0.04 | $0.01 | $0.15 / $0.60 −73% | 1000k | ✅ |
 | `deepseek-v4-flash-0731` | $0.06 | $0.06 | $0.005 | $0.15 / $0.60 −60% | 1000k | ✅ |
 | `deepseek-v4-pro-0813` | $0.50 | $0.50 | $0.10 | $0.66 / $1.98 −24% | 1000k | ✅ |
+| `deepseek-v4.1-flash-1214` | $0.30 | $1.20 | $0.006 | — | 1000k |  |
 | `deepseek-v4.1-flash-1017` | $0.04 | $0.04 | $0.01 | — | 1000k | ✅ |
 | `deepseek-v4.1-flash-1017-hq` | $0.10 | $0.10 | $0.02 | — | 1000k |  |
 
@@ -87,8 +99,8 @@ Open-weight models with the refusal layer removed (**abliterated**) or fine-tune
 | Model ID | Input | Output | Cached input | Official (in / out) | Context | Trial |
 |---|---|---|---|---|---|---|
 | `grok-4.7` | $0.20 | $0.20 | $0.04 | $2.00 / $6.00 −90% | 500k | ✅ |
-| `grok-4.6` | $0.20 | $0.20 | $0.04 | $2.00 / $6.00 −90% | 500k |  |
-| `grok-4.5` | $0.20 | $0.20 | $0.04 | $2.00 / $6.00 −90% | 200k |  |
+| `grok-4.6` | $0.20 | $0.26 | $0.04 | $2.00 / $6.00 −90% | 500k |  |
+| `grok-4.5` | $0.20 | $0.26 | $0.04 | $2.00 / $6.00 −90% | 200k |  |
 
 ## Xiaomi
 
@@ -104,11 +116,16 @@ Open-weight models with the refusal layer removed (**abliterated**) or fine-tune
 | `kimi-k3` | $0.20 | $0.20 | $0.06 | — | 1000k | ✅ |
 | `kimi-k3.1-pro` | $0.60 | $0.60 | $0.10 | — | 1000k | ✅ |
 
-## Other
+## Amazon
 
 | Model ID | Input | Output | Cached input | Official (in / out) | Context | Trial |
 |---|---|---|---|---|---|---|
-| `gemini-4-carbon` | $1.00 | $1.00 | $0.10 | — | — |  |
-| `gpt-6.2-sol` | $0.30 | $0.30 | $0.08 | — | — |  |
+| `amazon-ergo` | $1.90 | $5.90 | $0.20 | — | 1000k |  |
+
+## Meta
+
+| Model ID | Input | Output | Cached input | Official (in / out) | Context | Trial |
+|---|---|---|---|---|---|---|
+| `muse-spark-1.3` | $1.25 | $4.25 | $0.15 | — | 1049k |  |
 
 Official prices are the providers' public list prices, shown for comparison. You are responsible for using any model lawfully.

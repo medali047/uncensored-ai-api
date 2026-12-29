@@ -33,7 +33,7 @@ In **Connection**, choose **Gateway**, then fill in the **Gateway credentials** 
 
 Scroll down to **Models** and add the model IDs you want, one by one, copied exactly from [the model list](https://apixoai.online/models). For example:
 
-- `claude-fable-5`
+- `claude-sonnet-5`
 - `gpt-6-astra`
 - `gemini-4-neon`
 
